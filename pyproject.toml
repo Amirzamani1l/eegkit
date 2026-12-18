@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eegkit"
+version = "0.1.0"
+description = "EEG motor imagery processing and classification toolkit"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mne>=1.6",
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "scikit-learn",
+    "pygame",
+]
+
+[tool.setuptools.packages.find]
+include = ["eegkit*"]
