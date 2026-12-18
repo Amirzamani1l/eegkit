@@ -1,0 +1,7 @@
+mne>=1.6
+numpy
+scipy
+matplotlib
+scikit-learn
+pygame
+pytest
