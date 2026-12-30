@@ -17,6 +17,22 @@ EEGKit is a Python-based research project for processing and classifying electro
 
 Built using **MNE, NumPy, SciPy, scikit-learn and PyTorch**, it combines classical machine learning, deep learning, signal visualization, and an interactive Pygame demonstration.
 
+<p align="center">
+  <img src="docs/assets/eegkit-demo.svg" alt="EEGKit concept illustration: EEG waveforms classified as left or right motor imagery" width="900">
+</p>
+
+<p align="center">
+  <i>Concept illustration (not a screenshot): EEG signals in, left/right motor-imagery prediction out.</i>
+</p>
+
+**Try the interactive demo without downloading EEG data:**
+
+```bash
+python demo.py --fake
+```
+
+See [Getting Started](#getting-started) for installation and [Interactive Visualization](#interactive-visualization) for how the demo works.
+
 > **Important:** EEGKit currently works with prerecorded EEG datasets. It does not connect to physical EEG headsets or provide live brain-computer interface control. It is an educational and research-oriented project, not a mind-reading system.
 
 [Persian Documentation](README.fa.md)
@@ -251,7 +267,7 @@ You can help by:
 - Improving documentation.
 - Reporting bugs or suggesting new features.
 
-Feel free to open an issue or submit a pull request.
+Feel free to open an issue or submit a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md) for setup and guidelines.
 
 ---
 
@@ -268,6 +284,12 @@ This project is released under the **MIT License**.
 See [LICENSE](LICENSE) for details.
 
 ---
+
+---
+
+<p align="center">
+  ⭐ <b>If EEGKit helps your BCI learning or research, consider starring this repo</b> — it helps other learners find the project.
+</p>
 
 <p align="center">
   <b>EEGKit — Exploring the intersection of neuroscience, signal processing, and machine learning.</b>

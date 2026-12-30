@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use EEGKit in your research or learning, please cite it as below."
+title: "EEGKit: An Open-Source EEG Signal Processing & Motor Imagery Classification Toolkit"
+abstract: >-
+  EEGKit is a Python-based research toolkit for processing and classifying
+  electroencephalography (EEG) signals, with a focus on left-versus-right
+  hand motor imagery. It combines a CSP + LDA classical machine learning
+  baseline, an EEGNet deep learning implementation in PyTorch, signal
+  visualization, and an interactive Pygame demonstration, using the public
+  PhysioNet EEG Motor Movement/Imagery dataset. It works with prerecorded
+  data and is intended for education and research, not medical or clinical use.
+authors:
+  - name: "Amirzamani1l"
+repository-code: "https://github.com/Amirzamani1l/eegkit"
+url: "https://github.com/Amirzamani1l/eegkit"
+license: MIT
+version: "0.1.0"
+keywords:
+  - EEG
+  - brain-computer interface
+  - BCI
+  - motor imagery
+  - signal processing
+  - machine learning
+  - deep learning
+  - EEGNet
+  - CSP
+  - Python
+  - neuroscience
