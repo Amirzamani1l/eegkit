@@ -25,7 +25,9 @@ class EEGNet(nn.Module):
             nn.Dropout(drop),
         )
         with torch.no_grad():
+            self.eval()
             n = self.block2(self.block1(torch.zeros(1, 1, n_ch, n_times))).numel()
+            self.train()
         self.fc = nn.Linear(n, n_classes)
 
     def forward(self, x):
@@ -47,9 +49,10 @@ class EEGNetClassifier:
         self.net = None
 
     def fit(self, X, y, verbose=False):
+        self.classes_, y_idx = np.unique(y, return_inverse=True)
         X = torch.tensor(_norm(X), dtype=torch.float32).unsqueeze(1)
-        y = torch.tensor(y, dtype=torch.long)
-        self.net = EEGNet(X.shape[2], X.shape[3]).to(self.device)
+        y = torch.tensor(y_idx, dtype=torch.long)
+        self.net = EEGNet(X.shape[2], X.shape[3], n_classes=len(self.classes_)).to(self.device)
         opt = torch.optim.Adam(self.net.parameters(), lr=self.lr)
         loss_fn = nn.CrossEntropyLoss()
         for ep in range(self.epochs):
@@ -75,4 +78,4 @@ class EEGNetClassifier:
             return torch.softmax(self.net(X), dim=1).cpu().numpy()
 
     def predict(self, X):
-        return self.predict_proba(X).argmax(axis=1)
+        return self.classes_[self.predict_proba(X).argmax(axis=1)]
