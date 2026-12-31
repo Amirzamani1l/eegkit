@@ -110,6 +110,16 @@ The PhysioNet dataset is downloaded automatically through MNE when needed.
 
 ## Usage
 
+### Quickstart without downloading data
+
+[`examples/quickstart_synth.py`](examples/quickstart_synth.py) runs the full
+CSP + LDA pipeline on synthetic trials — a fast end-to-end check of your
+installation:
+
+```bash
+python examples/quickstart_synth.py
+```
+
 ### EEG Signal Analysis
 
 ```bash
